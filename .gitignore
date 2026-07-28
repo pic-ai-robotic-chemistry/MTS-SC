@@ -1,0 +1,5 @@
+.python-version
+.vscode/
+*.pyc
+*.log
+pyproject.toml
