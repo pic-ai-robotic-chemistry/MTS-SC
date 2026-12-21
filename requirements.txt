@@ -1,0 +1,11 @@
+# Python 3.10
+matplotlib==3.2.2
+colorama==0.4.6
+flask
+requests
+ortools
+docplex
+pydantic
+pandas
+scipy
+openpyxl
